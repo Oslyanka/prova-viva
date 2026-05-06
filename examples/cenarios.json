@@ -1,0 +1,11 @@
+[
+  {
+    "nome": "lista chamados abertos",
+    "metodo": "GET",
+    "url": "http://localhost:8080/api/chamados?status=ABERTO",
+    "esperado": {
+      "status": 200,
+      "campos_obrigatorios": []
+    }
+  }
+]
